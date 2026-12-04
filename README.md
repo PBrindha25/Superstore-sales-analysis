@@ -6,7 +6,7 @@ End-to-end analysis of retail sales data using **Python, SQL and Power BI**: dat
 
 ## Dashboard
 
-!\[Dashboard](dashboard/dashboard.png)
+![Dashboard](dashboard/dashboard.png)
 
 Power BI dashboard with KPIs (total sales, total profit, profit margin, total orders), monthly sales trend, profit by sub-category, and sales and profit by region. It can be filtered by year and category.
 
@@ -48,7 +48,7 @@ Superstore Sales dataset (Kaggle): 9,994 order lines and 21 columns, covering 20
 
 ## Sales Forecast
 
-!\[Forecast](dashboard/forecast.png)
+![Forecast](dashboard/forecast.png)
 
 * **Method:** Holt-Winters exponential smoothing (additive trend and seasonality, 12-month cycle) on monthly sales.
 * **Validation:** the model was trained on 2011 to mid-2014 and tested on the last 6 months. **MAPE: 15.8%.**
